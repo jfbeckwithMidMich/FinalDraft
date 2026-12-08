@@ -39,7 +39,7 @@ function full_table(){
     Last_orange.forEach(element => {
         element.style.color = "Black";
     })
-};
+}
 
 function some_table(){
     returplayer.play()
@@ -55,7 +55,7 @@ function some_table(){
         Last_orange.forEach(element => {
         element.style.color = "Black";
     })
-};
+}
 
 
 function no_table(){
@@ -72,4 +72,4 @@ function no_table(){
         Last_orange.forEach(element => {
         element.style.color = "Orange";
     })
-};
+}
