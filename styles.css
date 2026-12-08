@@ -21,7 +21,6 @@
 *{
     padding: 0;
     margin: 0;
-    box-sizing: 0;
 }
 
 
@@ -29,16 +28,16 @@
 
 h1 {
     font-size: 5em;
-    margin: 50px 0px 50px 50px; /* top right bottom left*/
+    margin: 50px 0 50px 50px; /* top right bottom left*/
     font-family: "Italianno", cursive;
     color: #FFCC33;
 }
 
 h2 {
     font-size: 3em;
-    margin: 50px 0px 50px 10px;
+    margin: 50px 0 50px 10px;
     font-family: "Italianno", cursive;
-    color: #FFCC33
+    color: #FFCC33;
 }
 
 
@@ -80,8 +79,7 @@ nav {
     grid-row-end: -1 ; /* -1 makes navigation take the whole column */
     display: flex;
     flex-direction: column;
-    border: 0px;
-
+    border: 0;
 }
 
 ul {
@@ -96,6 +94,8 @@ li {
     margin: 5px;
     padding: 5px;
     align-self: center;
+    background-color: #4000AA;
+    border-radius: 5px;
 }
 
 
@@ -137,11 +137,6 @@ li {
         border-radius: 10px;
 }
 
-/* Navigation flexbox */
-
-nav {
-    display: block;
-}
 
 
 
@@ -194,7 +189,7 @@ footer {
 
 /* footer buttons */
 
-footer button{
+.button{
     flex-wrap: nowrap;
     display: block;
     width: 50px;
@@ -227,21 +222,18 @@ a {
     font-weight: bold;
 }
 
-li{
-    background-color: #4000AA;
-    border-radius: 5px;
-}
+
 
 li a {
     color:#FFCC33;
 }
 
 a :hover {
-    color:#FFCC33
+    color:#FFCC33;
 }
 
 a :visited {
-    color:#FFCC33
+    color:#FFCC33;
 }
 
 
