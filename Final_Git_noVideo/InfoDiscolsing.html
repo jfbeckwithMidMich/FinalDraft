@@ -1,0 +1,106 @@
+<!-- Joseph Beckwith -->
+<!-- CIS 135 -->
+<!-- Final -->
+
+<!DOCTYPE html>
+<html lang='en'>
+    <head>
+	    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	    <title>Dev Info</title> <!-- This gives us a tab name -->
+        <link rel="stylesheet" href="styles.css"> <!-- Grabs our Css file -->
+    </head>
+    <body>
+
+
+        <header>
+            <h1>Disclosing Information</h1>
+            <h2>Letting users know how things work</h2>
+            <a href="https://www.warframe.com/" tabindex="1"><img src="images/Lotus.jpg" alt="Warframe Lotus Symbol, links to Warframe.com"></a>
+        </header>
+
+        <main>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html" tabindex="2">Home</a></li>
+                    <li><a href="FOMO.html" tabindex="3">FOMO</a></li>
+                    <li><a href="InfoDiscolsing.html" tabindex="4">Informing Users</a></li>
+                </ul>
+            </nav>
+
+            <article>
+
+                <section class="primary odd">
+
+                    <section class="content"> <!-- youtube short embedding --> <!-- to get the youtube link to work the link was changed from youtube.com to yout-ube.com -->
+                        <iframe width="500" height="281" src="https://www.yout-ube.com/embed/F-V3aN69-8U" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </section>
+
+                    <section class="text_box">
+                        <h2>Why Information Matters</h2>
+                        <p>Users of software need to be able to know how the software works in as many aspects as possible. Warframe is horrible at this in many different ways. However the worst possible cases are those in which understanding how the code works requires brute force testing of everything. To the left is a video talking about one of the worst offending issues in Warframe, where a "modifier" affects diffrent items in different ways for sometimes no discernible reason.</p>
+                    </section>
+
+                </section>
+
+                <section class="primary even">
+
+                    <section class="content">
+                        <fieldset>
+                            <ul> <!-- extra spacing added in the form to help try to diagnose the stupid red "</li" that's sitting there for no reason at all!!! -->
+                                <li><label for="form-multishot">Multishot:</label><input type="number" name="Multi_mod" value="1" id="form-multishot" tabindex="5"></li>
+                                <li><label for="form-damage">Damage:</label><input type="number" name="Damage_mod" value="100" id="form-damage" tabindex="6"></li>
+                                <li><label for="form-physical">Physical Damage:</label><input type="number" name="Physical_mod" value="0" id="form-physical" tabindex="7"></li>
+                                <li><label for="form-elemenal">Elemental Damage:</label><input type="number" name="Element_mod" value="0" id="form-elemenal" tabindex="8"></li>
+                                <li><label for="form-critical_chance">Critical Chance:</label><input type="number" name="CC_mod" value="0.2" id="form-critical_chance" tabindex="9"></li>
+                                <li><label for="form-critical_damage">Critical Damage:</label><input type="number" name="CD_mod" value="2" id="form-critical_damage" tabindex="10"></li>
+                            </ul>
+                        </fieldset>
+                    </section>
+
+                    <section class="text_box">
+                        <h2>Warframes main miscommunication issues</h2>
+                        <p>To the right is an example form to illustrate the issues with how Warframe does not inform the player on how to actually play the game. For example, if a weapon has a positive multishot modifier on it it will increase the chance that an extra arrow/bullet/pellet appears. However if the final multishot number goes below 1 it doesn't have a chance to not shoot anything. However, it use to be the case where you could fire nothing at all. The in game damage calculator will display the ammount of damage done on average through positive multihot. So if you have +10% multishot it will say your damage is 110% of your base damage. Damage mods modify the final damage of all types and are calculated at the end and not the beginning.</p>
+                        <p>A physical damage mod will modify the damage of the weapon based off of the weapons initial physical damage of that type. However an elemental mod will give a weapon damage of that element based off of the weapons initial total damage.</p>
+                        <p>With the four previous examples all of the damage is calculated for the player, however for critical damage nothing is displayed for the player. If your weapon starts out with 30% critical chance and 2x critical damage and you change it to have 100% critical chance, it will not tell you that you do more damage on average, much unlike the multishot modification updates.</p>
+                    </section>
+
+                </section>
+
+                <!--  This content was added at the end, but then removed due to Gihub file size limits
+                <section class="primary odd">
+
+                    <section class="content">
+                        <video width="500" height="281" controls>
+                            <source src="video/Damage_mods.mkv" loading="lazy">
+                            <source src="video/Damage_mods.mp4" loading="lazy">
+                        </video>
+
+                    </section>
+
+                    <section class="text_box">
+                        <h2>Video Transcript:</h2>
+                        <p>I wanted to illustrate this issue a bit better, using weapons such as the "acrid". It's a pistol that doesn't have any (inate) physical mods (damage) to it. So if I try to add in say heat to this toxin that the weapon has it takes the total damage, mulitplies it by the 1.65, adds that in as heat, combines it with the toxin to create gas with a total damage of 114. But if we were to add something such as this slash mod, it does nothing to the damage. There is no slash for it to modify to. If we go to a different weapon, such as the "Arca Sisco", and we look at that slash mod, we have bit of slash to work off of, we add in the mod and it modifies just the slash. As you can see the puncture did not change what-so-ever.</p>
+                    </section>
+                -->
+
+                </section>
+
+
+            </article>
+            
+
+        </main>
+
+
+        <footer>
+            <a href="FOMO.html" id="button_left" class="button" tabindex="11"></a> <!-- this is an button and doesn't need alt text for it's image -->
+            <p>
+                <a href="mailto:JFBeckwith@cmich.edu" tabindex="12">Joseph Beckwith</a> Final: Analysis of product, Last Edit: <time datetime="2026-12-13">December, 13th, 2026</time>
+            </p>
+            <!-- fake button as there is no next page -->
+            <div></div>
+        </footer>
+    </body>
+</html>
